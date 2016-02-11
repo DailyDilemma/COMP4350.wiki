@@ -9,4 +9,4 @@ Adding a New Field
 * Add the field/object to the MVC controller
 * Display the field in the View
 * Style the field and verify the validation works
-* If the field is editable, write an edit and save method for each.
+* If the field is editable, write an edit and save method for it.
