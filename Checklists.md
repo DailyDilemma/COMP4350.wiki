@@ -1,4 +1,4 @@
-Completely Adding a New Field
+Adding a New Field
 -----------------------------
 * Add the field or object to the entity framework code-first object(s)
 * Annotate the new field/objects with the field's constraints (ie. Required, Type, MaxLength, etc.)
